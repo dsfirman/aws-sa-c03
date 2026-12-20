@@ -1,0 +1,24 @@
+# --- OneNote backups and loose notebook files --------------------------
+# Binary, ~80 MB, do not diff, and these backups contain live credentials.
+*.one
+*.onetoc2
+*.onetoc
+Notes_fromOffice/
+OneNote_RecycleBin/
+
+# OneNote packages are normally excluded too, but this one is tracked on
+# purpose. It is a CAB archive: GitHub push protection does NOT scan inside
+# it, so any credential in it will be pushed silently. Keep this list to
+# exactly the packages you have verified by opening them.
+*.onepkg
+!AWS Cheat Sheet Home.onepkg
+
+# --- Office lock / autosave / temp files --------------------------------
+~$*
+~WRL*.tmp
+*.tmp
+
+# --- OS noise ------------------------------------------------------------
+Thumbs.db
+Desktop.ini
+.DS_Store
